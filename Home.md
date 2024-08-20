@@ -1,5 +1,4 @@
 Welcome to the ku-polls wiki!
-## Timeline
 
 |   Topic    | Description |
 |:---------:|-------------------------|
