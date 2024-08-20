@@ -19,9 +19,9 @@ There are existing applications for this on the Internet,
 such as Google Forms and SurveyMonkey, but they
 have limitations or unwanted features. 
 
-Google Forms provides many different poll formats, such as multiple choice,
+Google Forms provides many different poll formats, such as multiple-choice,
 check box, linear scale (1-5), short answer, date selection, and choice grids.
-Some limitations are that it cannot set opening and closing date/times for poll questions,
+Some limitations are that it cannot set opening and closing dates/times for poll questions,
 the poll creator must carefully set options to ensure that each user can submit only 1 response
 and be able to edit a prior response, and no way to restrict who
 can submit an answer. 
@@ -43,7 +43,7 @@ on domain or individual identity.
 |:------------|:--------------------------------------------------|
 | Event Organizer | Easy way to get custom user feedback on an event.    |
 | Student Groups  | Query members' preferences or opinions, see ongoing results.  |
-| Poll Respondent | Find and respond to a poll quickly, have my identity protected, see a summary of how others have responded. |
+| Poll Respondent | Find and respond to a poll quickly, have my identity protected, and see a summary of how others have responded. |
 | Event Participant | See how everyone responds to a poll about the event. |
 
 
@@ -80,7 +80,7 @@ Two such products are:
 
 ## Main Features
 
-1. Poll or survey questions have multiple choices where the respondant chooses one. Each poll question can have its own specific start and end date (the polling period). If not specified then a poll remains open indefinitely.
+1. Poll or survey questions have multiple choices where the respondent chooses one. Each poll question can have its own specific start and end date (the polling period). If not specified then a poll remains open indefinitely.
 2. Authenticated users can submit a response to any poll question during the polling period.
 3. A user can revisit a poll page to view his/her response, and can change it during the polling period.
 4. No responses or change to a response are allowed after a poll's end date.
@@ -107,4 +107,5 @@ These features will not be in the initial release but may be added to future rel
 
 ## References
 
-1. [Advantis](https://www.edvantis.com/blog/project-vision-in-software-development/) has good suggestions on creating a vision.
+1. [Edvantis](https://www.edvantis.com/blog/project-vision-in-software-development/) has good suggestions on creating a vision.
+2. [Project Planning by Stellman and Greene](https://cpske.github.io/ISP/vision/Project-Planning-Stellman-and-Greene.pdf)
