@@ -16,5 +16,5 @@ Visitors can vote and see the voting results. Admin can add and modify poll ques
 ## Acceptance Criteria
 1. When visitors vote, the voting results also update.
 2. The program will tell the user to vote if they don't select a choice but try to submit a vote.
-3. Admin can change publication date, question contents, and choices
+3. Admin can change publication date, question contents, and choices.
 4. Only the most recent question in the database (excluding future scheduled questions) is available for voting.
