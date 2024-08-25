@@ -23,3 +23,6 @@ Visitors can vote and see the voting results. Admin can add and modify poll ques
 2. The program will tell the user to vote if they don't select a choice but try to submit a vote.
 3. Admin can change question contents and choices or delete them
 4. Only the most recent question in the database (excluding future scheduled questions) is available for voting.
+
+## Tasks
+
