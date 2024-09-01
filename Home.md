@@ -7,4 +7,5 @@ Welcome to the ku-polls wiki!
 |     [[Project plan]]     | Defines the work to be done, risks, planner for the project  |
 |     [[Iteration 1 Plan]]     |Defines features of ku-polls in first week  |
 |     [[Iteration 2 Plan]]     |Defines features of ku-polls in Second week  |
+|     [[Domain Model]]     |Domain Models of Ku-polls |
 
