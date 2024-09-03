@@ -9,5 +9,5 @@
 ```
 def votes(choice: Choice) -> int:
         """Return the total number of votes for a choice."""
-        return Choice.objects.filter(choice_text=choice.text).count()
+        return Votes.objects.filter(choice_text=choice.text).count()
 ```
