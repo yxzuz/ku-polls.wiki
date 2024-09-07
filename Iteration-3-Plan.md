@@ -20,7 +20,7 @@ When a user submits a vote there is visual confirmation of his vote, such as a m
 
 
 ## Acceptance Criteria
-1. 
+1. If you are not logged in, when you try to submit a vote you should be directed to the login page.
 
 
 ## Tasks
