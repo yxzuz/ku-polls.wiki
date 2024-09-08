@@ -6,8 +6,10 @@ Only authenticated users can vote and visitors who want to vote will be redirect
 ## Milestone
 |   Milestones   | Evaluation criteria |
 |:---------:|-------------------------|
-|     1     | |
-
+|     1     | There're navigation for login, logout|
+|     2    | Links for login and logout are accessible from all pages.|
+|     3     | Visitor will be redirect to login page if they want to vote|
+|     4     | Authenticated user can only vote one choice per question|
 
 ## Features
 1. A visitor must authenticate (login) in order to submit a vote or change his vote(s).
@@ -20,7 +22,9 @@ When a user submits a vote there is visual confirmation of his vote, such as a m
 
 
 ## Acceptance Criteria
-1. If you are not logged in, when you try to submit a vote you should be directed to the login page.
+1. If user hasn't log in, when he/she try to submit a vote you should be directed to the login page.
+2. The radio button remembered user's old vote.
+3. There's message when user changed their vote.
 
 
 ## Tasks
