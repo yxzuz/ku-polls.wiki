@@ -1,7 +1,7 @@
 # Iteration 3 Plan
 
 ## Goal
-
+Only authenticated users can vote and visitors who want to vote will be redirect to login page
 
 ## Milestone
 |   Milestones   | Evaluation criteria |
