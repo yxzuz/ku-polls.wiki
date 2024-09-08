@@ -2,10 +2,10 @@
 ![iteration1](https://github.com/yxzuz/ku-polls/blob/main/wiki_images/iteration1.png)
 
 ## iteration 2
-
+![iteration2](https://github.com/yxzuz/ku-polls/blob/main/wiki_images/iteration2.png)
 
 ## iteration 3
-![iteration3](https://github.com/yxzuz/ku-polls/blob/main/wiki_images/iteration3.1.png)
+![iteration3](https://github.com/yxzuz/ku-polls/blob/main/wiki_images/iteration3.png)
 ```
 @property
 def votes(choice: Choice) -> int:
